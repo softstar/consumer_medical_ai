@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "consumer-medical-ai"
+version = "0.1.0"
+description = "Open-Source Patient Billing Intelligence Platform"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["consumer_medical_ai*"]
